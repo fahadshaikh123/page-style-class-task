@@ -1,0 +1,109 @@
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.group {
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20230617/pngtree-abstract-3d-design-featuring-red-and-black-geometric-shapes-image_3640129.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 350px;
+    text-align: center;
+    color: white;
+    font-style: italic;
+    padding: 70px 20px 20px 20px;
+}
+
+.group h1 {
+    margin-bottom: 15px;
+    font-size: 36px;
+}
+
+.group p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+
+.search-form input {
+    height: 30px;
+    width: 250px;
+    padding-left: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.search-form button {
+    background-color: black;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    transform: scale(1);
+    transition: transform 0.3s;
+}
+
+.search-form button:hover {
+    transform: scale(1.2);
+}
+
+
+.categories-title {
+    text-align: left;
+    
+    margin: 40px 0 20px 0;
+    font-size: 24px;
+}
+
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 0 20px 40px 20px;
+}
+
+
+.card {
+    background-color: lightgray;
+    width: 70%;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 50%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+img{
+    width: 20px;
+}
+
+
+
+
+
+
+    
+    
